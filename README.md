@@ -4,6 +4,8 @@
 
 **AI Engineer building production AI apps, multi-agent systems, video/script pipelines, and Meta &amp; Shopify workflow automations.**
 
+**Languages:** Python · TypeScript · JavaScript · SQL (DuckDB) · HTML/CSS &nbsp;|&nbsp; **AI & APIs:** Claude · Gemini · Meta Marketing API & CAPI · Shopify · MCP · Cloudflare Workers
+
 [![Interactive CV](https://img.shields.io/badge/Interactive_CV-Open_Live_Site-6A3DF0?style=for-the-badge)](https://kevcode-absurd.github.io/kevin-mark-application/)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/kevin-mark-d-rozario/)
 [![Email](https://img.shields.io/badge/Email-kevinmark7498%40gmail.com-18222E?style=for-the-badge&logo=gmail&logoColor=white)](mailto:kevinmark7498@gmail.com)
