@@ -1,55 +1,96 @@
-# Hi, I'm Kevin Mark D'Rozario
+<div align="center">
 
-**AI Engineer building production agentic systems for D2C & performance marketing** — Meta Ads automation, AI creative/video pipelines, predictive creative modeling, zero-LLM MCP data engines, evals, and deterministic guardrails.
+# Kevin Mark D'Rozario
 
-[![D2C Town](https://img.shields.io/badge/Live-AI%20Blocks%20D2C%20Town-15803D?style=flat-square)](https://useaiblocks.com/d2c/founders)
-[![AI Blocks](https://img.shields.io/badge/Live-useaiblocks.com-111111?style=flat-square)](https://useaiblocks.com/)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Kevin%20Mark%20D'Rozario-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/kevin-mark-d-rozario/)
-[![Email](https://img.shields.io/badge/Email-kevinmark7498%40gmail.com-111111?style=flat-square&logo=gmail&logoColor=white)](mailto:kevinmark7498@gmail.com)
+**I ran 1,000+ Meta campaigns for D2C brands. Then I built the AI systems to run them.**
 
----
+[![Interactive CV & Application](https://img.shields.io/badge/Interactive_CV-Open_Live_Site-6A3DF0?style=for-the-badge)](https://kevcode-absurd.github.io/kevin-mark-application/)
+[![AI Blocks D2C Town](https://img.shields.io/badge/Live_App-D2C_Town_Tour-2FAE6A?style=for-the-badge)](https://useaiblocks.com/d2c/founders)
+[![AI Blocks](https://img.shields.io/badge/Platform-useaiblocks.com-1F2B37?style=for-the-badge)](https://useaiblocks.com/)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/kevin-mark-d-rozario/)
+[![Email](https://img.shields.io/badge/Email-kevinmark7498%40gmail.com-1F2B37?style=for-the-badge&logo=gmail&logoColor=white)](mailto:kevinmark7498@gmail.com)
 
-### Background
-
-- **6+ years in performance marketing** across the **US, Europe, and Asia** — **$5M+ in revenue**, **1,000+ Meta campaigns**, and **600M+ users reached** across D2C/e-commerce, SaaS, EdTech, and lead-gen.
-- **Left Accenture tech consulting** to build full-stack **Agentic AI systems** for e-commerce creative, media buying, and operations.
-- **MBA (Finance), XLRI Jamshedpur** (#4 in India · **XAT Rank 3 / 99.997%ile** out of ~100K candidates) · **Stanford CS329Z** (*Engineering AI Agents*) · B.E. Mechanical Engineering.
+</div>
 
 ---
 
-### Flagship Systems
+### Real D2C & Direct Response Outcomes (Before & Alongside AI)
 
-#### 1. [AI Blocks D2C Town](https://github.com/KevCode-Absurd/ai-blocks-ecom-os) · [Live Showcase (`useaiblocks.com/d2c/founders`)](https://useaiblocks.com/d2c/founders)
-*Full-stack multi-agent operating system for D2C brands & agencies (1,100+ files · 85+ screens · 26 PRDs · 168 test suites)*
-- **Creative Studio, Video Pipeline & Blind Gemini Ad Analysis:** Decomposes historical Meta video ads into unbiased visual tags and timestamped script beats (`hook` → `offer` → `cta`), runs statistical element-level ROAS lift regressions, generates 18 ready-to-test creative concepts + deep briefs (1-click Google Docs export), and runs a Static Ads Studio & 6-Stage Video Pipeline with Brand Brain fact-checking.
-- **Predictive 3D Creative Vector Simulator & Oracle Early Signals:** Pure-NumPy 768-d semantic + behavioral creative vector space (`<5ms` pre-spend simulation + 30-day walk-forward backtest) alongside an Early Signals statistical engine (5-fold CV R², WLS, budget response curves) predicting 14–28 day ROAS/POAS from an ad's first 3–7 days.
-- **Zero-LLM MCP Connectors & Profit CAPI Edge Worker:** Direct Python remote MCP & Graph API connectors for **Meta Ads, Shopify, Klaviyo, Google Ads, GA4, Firecrawl, and Apify** at `$0` LLM cost, plus a **Cloudflare Profit CAPI Worker** that sends real order gross profit (`AIB_GrossProfit`) to Meta without touching the store's native `Purchase` event.
-- **Always-On Multi-Agent OS & Guardrails:** Headless daily sync, P0–P4 morning briefs, unified desks (Meta Ads, Google Ads, Creative, Landing/CRO, Open-SEO/AEO/GEO, Retention, Founder Profit/Stock), **1-tap Slack & WhatsApp approval webhooks**, deterministic code guardrails, and audit undo.
-- **Deploy Anywhere:** 1-command synthetic demo (`python -m core.console clients/example-brand --port 8767`), native desktop app (`pywebview`), mobile PWA, or **Cloudflare BYOC Kit** (Workers + Containers + AES-256-GCM encrypted R2 OAuth vault at `~$5–$7/mo` for 1–40+ brands).
-
-#### 2. [AI Blocks (`useaiblocks.com`)](https://github.com/KevCode-Absurd/ai-building-blocks) — *Open AI Library, Specialist Packs & Public MCP Server*
-- Live catalog of **~5,500 AI blocks** (skills, workflows, agents, prompts, and mini tools) with automated safety scanning and real before/after samples.
-- Public **MCP server (`/mcp`)** with specialist discovery (`find_specialist`, `prepare_specialist`), outcome-delivery planning, and golden-task role evals (`tools/eval-roles.mjs`).
-
-#### 3. [Mercatura Client Starter](https://github.com/KevCode-Absurd/mercatura-client-starter) — *TypeScript D2C Creative, CRO & SEO Workspace*
-- Isolated per-brand local workspace with explicit per-channel budget caps (text, image, video) and pilot review gates before live asset generation.
-
-#### 4. [ecomOS](https://github.com/KevCode-Absurd/ecomOS) — *Grounded E-Commerce Intelligence Layer*
-- Converts 290+ e-commerce playbooks into traceable, condition-scoped knowledge cards with semantic retrieval and source-change invalidation.
-
-#### 5. Additional Private Systems Built in Production
-- **Moonshot OS:** Vertical-first 4-lane AI operations compiler (deterministic code → cheap/local screening → smart reasoning with cross-provider failover → human exception gates) featuring multi-model `pass^k` consistency evals, shadow-model cost arbitrage, and `PROV-O` audit lineage.
-- **Creative Engine:** End-to-end research-to-scripts-to-assets pipeline (customer research ingestion, verified quote extraction, audited Meta ad scripts, 12-frame PDP image templates, feedback-driven rule memory, and GEO citation outreach).
+- **$5M+ in client sales** across **1,000+ Meta campaigns**, **600M+ unique accounts reached**, and **30,000+ orders** across the US, Europe, and Asia.
+- **Scaled Gehna (Fine Gold Jewellery) by 1,400%** — from ₹5L to ₹70L–₹80L/month, lifting **AOV +62%** (₹12,000 → ₹19,450) and monthly orders **13x** (42 → 551/mo). Later deployed my D2C AI systems live on the brand.
+- **Scaled Oceedee (D2C Women's Apparel) by 700%** — from ₹5L to ₹35L/month while tripling **returning customer rate (10% → 30%)** and lifting profit margins by **+10%**.
+- **Doubled online sales for 10+ e-commerce brands in <6 months** — lifting **ROAS 4x → 6x**, improving **website CVR by +50%**, cutting **CPLPV by 76%**, **Cost per ATC by 40%**, and **CPA by 60%+**.
+- **Enterprise AI & GTM:** Shipped a production executive-insights **AI agent at Accenture** (30-person team, EMEA & Americas) and allocated **₹1–2 Cr across 60+ creators** for **Ola Electric** using a CPV/engagement model — then left consulting to build D2C AI systems full-time.
+- **Background:** MBA (Finance), **XLRI Jamshedpur** (**XAT 99.997%ile · Rank 3**) · **CFA Level II Candidate** (21% XIRR over 5.5 yrs on ₹1 Cr+ portfolio) · **Stanford CS329Z** (*Engineering AI Agents*) · B.E. Mechanical Engineering.
 
 ---
 
-### Stack & Engineering Principles
+### Flagship AI Systems Built for D2C Teams
 
-**Core Stack:** Python 3.11 · TypeScript / Plain JS · DuckDB · `dlt` · NumPy / pandas · Cloudflare Workers & R2 · MCP · Claude Agent SDK / Deep Agents / LangGraph · Anthropic Claude, Gemini, OpenAI, DeepSeek · Meta Marketing API & CAPI · Shopify · Klaviyo
+<a href="https://useaiblocks.com/d2c/founders">
+  <img src="https://useaiblocks.com/d2c/shots/town-light/town-1200.webp" alt="AI Blocks D2C Town — Interactive Operating System for D2C Brands" width="100%" />
+</a>
 
-| Principle | In Practice |
+#### 1. [AI Blocks D2C Town](https://github.com/KevCode-Absurd/ai-blocks-ecom-os) · [Interactive Product Tour (`useaiblocks.com/d2c/founders`)](https://useaiblocks.com/d2c/founders)
+*An end-to-end AI operating system built for D2C founders, creative teams, and media buyers — running online in your own cloud, as a desktop app, or on mobile.*
+
+<details open>
+<summary><strong>What the Creative Strategist &amp; Video Editor Get</strong></summary>
+
+- **Know why winners actually won:** Every historical video ad is broken into timestamped beats (3-second hook, problem, reveal, social proof, offer, CTA) without hindsight bias so editors replicate winning structures instead of guessing.
+- **Never start from a blank brief:** Pulls 18 fresh, data-backed creative test concepts mapped to funnel stage and landing pages, then exports full designer/editor briefs to Google Docs in 1 click.
+- **Ship more variations, faster:** Generates new hook angles, text overlays, static ad batches, and 6-stage AI video prototypes grounded in real buyer language.
+- **Built-in claim safety:** A shared **Brand Brain** checks every script, headline, and overlay against approved claims, product facts, and banned phrases before anything goes live.
+
+</details>
+
+<details>
+<summary><strong>What the Meta Media Buyer Gets</strong></summary>
+
+- **Test creatives before spending $1:** Scores newly uploaded videos and proposed campaigns against historical account winners and burners to filter out lookalike losers pre-spend.
+- **Kill bleeders on Day 3–7, scale winners sooner:** Identifies which early metrics (thumbstop, watch depth, CTR, ATC cost) predict Day 14–28 profit in your specific account.
+- **Optimize Meta for real profit, not fake ROAS:** Ranks every ad by true gross profit after COGS, shipping, and returns — and streams real order profit back to Meta via Profit CAPI without touching the store's native `Purchase` pixel.
+- **Error-free launches &amp; 1-tap approvals:** Budget scaling curves, kill/scale lists, and Launch Studio handoffs execute only after a 1-tap human sign-off in Slack, WhatsApp, or the console.
+
+</details>
+
+<details>
+<summary><strong>What the Founder &amp; Business Get</strong></summary>
+
+- **Know by 9am if yesterday actually made money:** Store orders, ad spend, COGS, shipping, fees, and refunds reconcile into one calm 2-minute morning brief where every number matches across every screen.
+- **Plug silent profit leaks automatically:** Catches ads still spending on low-stock SKUs, landing pages contradicting ad offers, and fatigued creatives before they burn five figures.
+- **Full data ownership &amp; tiny running costs:** Daily data syncs cost `$0` in LLM tokens, and the entire online web app runs privately in your own cloud account (~$5–$7/mo for 1–40+ brands) or locally on desktop.
+
+</details>
+
+---
+
+#### 2. [AI Blocks (`useaiblocks.com`)](https://github.com/KevCode-Absurd/ai-building-blocks) — *Open AI Workflow Library &amp; Specialist Platform*
+- Gives founders and marketing teams instant access to **~5,500 vetted AI workflows, prompts, agents, and mini-tools** with real before/after outputs and automated safety checks.
+- Ships a live public MCP connection so teams can pull proven specialist workflows directly inside Claude, ChatGPT, or Cursor.
+
+#### 3. [Mercatura Client Starter](https://github.com/KevCode-Absurd/mercatura-client-starter) — *Brand-Isolated Creative, CRO &amp; SEO Workspace*
+- Keeps creative generation predictable and safe per brand with explicit text, image, and video spend caps and human review gates before scaling production batches.
+
+#### 4. [ecomOS](https://github.com/KevCode-Absurd/ecomOS) — *Grounded E-Commerce Playbook Engine*
+- Turns 290+ proven e-commerce growth playbooks into brand-specific, traceable recommendations instead of generic AI advice.
+
+#### 5. Production Private Systems *(Available to Demo)*
+- **Creative Engine:** Turns real customer reviews into verified buyer quotes, audited Meta ad scripts, 12-frame PDP image templates, and permanent brand rules learned directly from editor corrections.
+- **Moonshot OS:** Routes routine work to deterministic code, fast screening to low-cost models, and strategic diagnosis to top models with strict budget caps and human approval gates (deployed on Gehna Fine Jewellery).
+
+---
+
+### How I Build AI That Moves Numbers
+
+| Principle | What It Means for the Business |
 |---|---|
-| **Code does the math, models do the judgment** | Every KPI, POAS calculation, cohort, budget curve, and walk-forward backtest runs deterministically in Python/DuckDB — zero LLM-invented numbers. |
-| **Zero-LLM where code wins** | Direct Python MCP and Graph API syncs move Meta, Shopify, GA4, and Klaviyo data at `$0` token cost; LLMs spend tokens strictly on creative synthesis, tagging, and diagnosis. |
-| **Persistent agents with hard guardrails** | Brand Brain fact-checks, `PreToolUse` safety locks, draft-only messaging, 1-tap Slack/WhatsApp approval gates, and hash-chained audit/undo trails before any live write. |
-| **Evals before hype** | Walk-forward creative backtests, 5-fold CV early-signal models, `pass^k` repeat-consistency benchmarks, bias auditors, and automated pytest + Cloudflare parity test suites. |
+| **No hallucinated financial numbers** | Every profit figure, cohort, and scaling curve is computed deterministically — AI never guesses your ROAS or margin. |
+| **Built for humans in the loop** | Designed side-by-side with strategists, editors, and buyers: 1-click Google Docs briefs, draft-only customer messages, and 1-tap Slack/WhatsApp approvals with instant undo. |
+| **Zero-waste operating economics** | Routine data syncs run in code at `$0` LLM cost; AI models spend budget strictly on creative intelligence, scripting, video/image generation, and diagnosis. |
+
+<div align="center">
+
+**[Explore My Full Interactive CV &amp; Live App Tour →](https://kevcode-absurd.github.io/kevin-mark-application/)**
+
+</div>
