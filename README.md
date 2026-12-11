@@ -32,9 +32,10 @@ Built to run alongside a high-spend D2C growth team across web, desktop, and mob
 5. **Guarded Meta Launches, Profit Bidding &amp; 1-Tap Approvals *(For Media Buyers &amp; Brand Operators)*:** Drop finished creatives or a Google Drive link to stage compliant paused Meta campaigns with copy, headlines, UTMs, and landing pages pre-filled. Budget curves show profitable scaling headroom, Profit CAPI feeds real gross margin back to Meta without touching the native `Purchase` pixel, and every live change waits for a single tap in Slack, WhatsApp, or the app.
 6. **Brand Brain Claim Guardrails &amp; True Daily Profit *(For the Brand &amp; Leadership)*:** Checks every script, overlay, static ad, and landing page against verified product facts and banned claims before launch, and reconciles Shopify orders, Meta spend, COGS, shipping, refunds, and SKU stock into one calm 9am brief.
 
-#### 2. [Mercatura Client Starter (`mercatura-client-starter`)](https://github.com/KevCode-Absurd/mercatura-client-starter)
-`TypeScript` `Node.js` `Claude` `Image & Video APIs`
-- Gives agencies and multi-brand creative teams isolated workspaces with hard per-channel spend caps (text, image, video) and pilot review gates so strategists and designers approve quality before scaling batch runs.
+#### 2. [Mercatura — Customer-Voice Creative Workspace (mercatura-client-starter)](https://github.com/KevCode-Absurd/mercatura-client-starter)
+`TypeScript` `Node.js` `Claude` `Review & Ticket Mining` `Image & Video APIs`
+- **Finds winning ads in customers' exact words:** Syncs reviews, support tickets, and post-purchase surveys (with PII redaction) to extract verified verbatim quotes — how buyers described the problem, what almost stopped them from buying, and the moment they realized it worked — and auto-tags them into ranked ad concepts, scripts, overlays, landing pages, and SEO.
+- **Built for real creative teams:** Isolates workspaces per brand with hard per-channel spend caps (text, image, video) and pilot review gates so strategists and designers approve quality before scaling full batches.
 
 #### 3. [ecomOS (`ecomOS`)](https://github.com/KevCode-Absurd/ecomOS)
 `Python` `Playbook Retrieval` `Brand Grounding`
