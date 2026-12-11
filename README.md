@@ -4,7 +4,7 @@
 
 **AI Engineer building production AI apps, multi-agent systems, video/script pipelines, and Meta &amp; Shopify workflow automations.**
 
-**Languages:** Python · TypeScript · JavaScript · SQL (DuckDB) · HTML/CSS &nbsp;|&nbsp; **AI & APIs:** Claude · Gemini · Meta Marketing API & CAPI · Shopify · MCP · Cloudflare Workers
+**Languages:** Python · TypeScript · JavaScript · SQL (DuckDB) · HTML/CSS &nbsp;|&nbsp; **AI &amp; APIs:** Claude · Gemini · Meta Marketing API &amp; CAPI · Shopify · MCP · Cloudflare Workers
 
 [![Interactive CV](https://img.shields.io/badge/Interactive_CV-Open_Live_Site-6A3DF0?style=for-the-badge)](https://kevcode-absurd.github.io/kevin-mark-application/)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/kevin-mark-d-rozario/)
@@ -14,39 +14,31 @@
 
 ---
 
-### Shipped Public Repositories &amp; Functionalities
+### Everything Shipped — Public Repositories &amp; How They Help the Team
 
 <a href="https://kevcode-absurd.github.io/kevin-mark-application/">
-  <img src="https://kevcode-absurd.github.io/kevin-mark-application/assets/shots/town.webp" alt="Multi-Agent D2C Operating System" width="100%" />
+  <img src="https://kevcode-absurd.github.io/kevin-mark-application/assets/shots/town.webp" alt="D2C Ad & Operations OS" width="100%" />
 </a>
 
 #### 1. [D2C Ad &amp; Operations OS (`ai-blocks-ecom-os`)](https://github.com/KevCode-Absurd/ai-blocks-ecom-os)
-*Production multi-agent app running online (Cloudflare Workers + R2 BYOC), as a native desktop app, and as a mobile PWA — built with Python, DuckDB, Claude, Gemini, Meta Marketing API, Meta CAPI, and Shopify MCP.*
+`Python` `TypeScript` `JavaScript` `SQL` `Claude` `Gemini` `Meta API & CAPI` `Meta Ad Library` `Shopify` `Cloudflare Workers` `MCP`
 
-<details open>
-<summary><strong>For Creative Strategists &amp; Video Editors</strong></summary>
+Built to run alongside a high-spend D2C growth team across web, desktop, and mobile — turning slow manual workflows into fast, safe daily execution:
 
-- **Video Generation, Scripts, Hooks &amp; Overlays:** Generates 12 opening hooks at once, runs a 6-stage AI video pipeline (scripts, storyboards, AI avatars, rendered clips), builds static variations, and exports editor-ready briefs to Google Docs in 1 click.
-- **Meta Ad Library &amp; Blind Video Tagging:** Decomposes winning historical videos into unbiased visual tags and timestamped script beats (`hook` → `problem` → `reveal` → `proof` → `offer` → `cta`) so editors know *why* winners worked.
-- **Claim &amp; Brand Guardrails:** A shared Brand Brain checks every script, overlay, landing page, and email against approved product facts and banned claims before launch.
-
-</details>
-
-<details open>
-<summary><strong>For Meta Media Buyers &amp; Growth Teams</strong></summary>
-
-- **Pre-Spend Creative Simulator &amp; Day 3–7 Early Signals:** Maps new uploads against historical winners/burners pre-spend and flags early Day 3–7 winners and bleeders before budget leaks.
-- **Drop-In Autonomous Launch Studio:** Drop finished MP4s/statics or a Google Drive link to generate 5 primary copy variations, 5 headlines, naming conventions, and compliant paused Meta campaigns.
-- **True Profit (POAS) &amp; Profit CAPI:** Reconciles Meta spend against Shopify orders, COGS, shipping, and refunds — and streams real order gross profit back to Meta without touching the store's native `Purchase` pixel.
-- **Zero-LLM Data Syncs &amp; 1-Tap Approvals:** Moves Meta, Shopify, Klaviyo, and GA4 data in code at `$0` LLM cost, with 1-tap Slack/WhatsApp approval gates and instant audit undo.
-
-</details>
+1. **End-to-End Video, Hook &amp; Script Creation *(For Creative Strategists &amp; Video Editors)*:** Takes an ad from first angle to finished cut — opening 3-second hook packs, beat-by-beat scripts, on-screen text overlays, storyboards, AI creator avatars, and rendered video clips, with 1-click Google Docs brief export so editors move straight into cutting.
+2. **Rapid Static Variations Locked to Brand Design *(For Graphic Designers &amp; Strategists)*:** Studies what already works in the account and generates fresh static concepts, headline angles, and overlay variations locked to the brand's actual fonts, colors, and product assets — multiplying weekly creative volume without losing visual polish.
+3. **Creative Intelligence &amp; Winning-Ad Breakdown *(For Creative Strategists &amp; Research Teams)*:** Automatically reviews every historical video and static ad in the account — breaking down hooks, pacing, visual beats, offers, and copy without hindsight bias so teams immediately see which traits actually drive profit.
+4. **Pre-Spend Ad Prediction &amp; Early Kill/Scale Signals *(For Meta Media Buyers)*:** Lets buyers upload a new cut before spending `$1` to see how closely it matches past winners versus fast burners, then flags Day 3–7 metrics that predict profitable Day 14–28 performance so bleeders get cut early and winners scale days sooner.
+5. **Guarded Meta Launches, Profit Bidding &amp; 1-Tap Approvals *(For Media Buyers &amp; Brand Operators)*:** Drop finished creatives or a Google Drive link to stage compliant paused Meta campaigns with copy, headlines, UTMs, and landing pages pre-filled. Budget curves show profitable scaling headroom, Profit CAPI feeds real gross margin back to Meta without touching the native `Purchase` pixel, and every live change waits for a single tap in Slack, WhatsApp, or the app.
+6. **Brand Brain Claim Guardrails &amp; True Daily Profit *(For the Brand &amp; Leadership)*:** Checks every script, overlay, static ad, and landing page against verified product facts and banned claims before launch, and reconciles Shopify orders, Meta spend, COGS, shipping, refunds, and SKU stock into one calm 9am brief.
 
 #### 2. [Mercatura Client Starter (`mercatura-client-starter`)](https://github.com/KevCode-Absurd/mercatura-client-starter)
-- Per-brand isolated TypeScript workspace for D2C ad creative, landing page CRO, and SEO workflows with hard per-channel budget caps (text, image, video) and pilot review gates before batch scaling.
+`TypeScript` `Node.js` `Claude` `Image & Video APIs`
+- Gives agencies and multi-brand creative teams isolated workspaces with hard per-channel spend caps (text, image, video) and pilot review gates so strategists and designers approve quality before scaling batch runs.
 
 #### 3. [ecomOS (`ecomOS`)](https://github.com/KevCode-Absurd/ecomOS)
-- Compiles 290+ direct-response and e-commerce playbooks into traceable, condition-scoped decision cards with semantic retrieval and automatic invalidation when sources change.
+`Python` `Playbook Retrieval` `Brand Grounding`
+- Turns 290+ real direct-response and e-commerce playbooks into traceable, store-specific recommendations tied to actual funnel bottlenecks instead of generic AI marketing advice.
 
 ---
 
@@ -62,6 +54,6 @@
 
 <div align="center">
 
-**[Open My Interactive CV &amp; Multi-Agent Demo →](https://kevcode-absurd.github.io/kevin-mark-application/)**
+**[Open My Interactive CV &amp; Live Multi-Agent Demo →](https://kevcode-absurd.github.io/kevin-mark-application/)**
 
 </div>
