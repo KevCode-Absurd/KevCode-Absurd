@@ -54,7 +54,7 @@ A full D2C creative &amp; video factory built around customers' exact words:
 - **Accenture (May–Oct 2026):** Built a production **C-suite AI agent** delivering automated EMEA &amp; Americas market insights; owned stakeholder alignment and authored the end-to-end system design document before leaving to build D2C AI systems full-time.
 - **Ola Electric (Strategy &amp; GTM, Grade A):** Allocated **₹1–2 Cr across 60+ video creators** using a CPV/engagement data model; rolled out a 100-city launch framework and compliance tracking across **1,175+ stores**.
 - **6+ Years in Performance Marketing &amp; Meta Ads (US, Europe, Asia):**
-  - Managed **1,000+ Meta campaigns**, **₹3 Cr+ in spend**, **600M+ unique reach**, and **$5M+ in client sales** (30,000+ orders, 12M+ site visits).
+  - Launched &amp; managed **1,500+ Meta campaigns**, **₹3 Cr+ in spend**, **600M+ unique reach**, and **$5M+ in client sales** (30,000+ orders, 12M+ site visits).
   - Scaled flagship D2C brands **700% to 1,400%** in monthly revenue, lifting **AOV +62%**, **repeat buyer rate 10% → 30% (+10% margin)**, **ROAS 4x → 6x**, and **website CVR +50%** while cutting **CPA >60%**.
   - Doubled online sales for **10+ e-com brands in <6 months**, architected Meta ads for a **UK EdTech platform (15M+ monthly users)**, and operated my own physical D2C store end-to-end at **15% net margin**.
 - **Education &amp; Finance:** MBA (Finance), **XLRI Jamshedpur** (**XAT 99.997%ile · Rank 3**) · **CFA Level II Candidate** (21% XIRR over 5.5 yrs on ₹1 Cr+ portfolio) · B.E. Mechanical Engineering.
