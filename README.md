@@ -45,7 +45,7 @@ Matches a store's actual bottleneck to the e-commerce playbooks that fit it, and
 
 - **Accenture, 2026.** Built an AI agent that gave senior leaders market insights for EMEA and the Americas, and wrote its system design.
 - **Ola Electric, 2025.** Strategy and go-to-market intern. Split ₹1–2 Cr across 60+ video creators and set up launch tracking for 1,175+ stores.
-- **Performance marketing, 2020–2024.** 1,500+ campaigns and $10M+ in revenue for the brands I worked with, more than $8M of it attributed directly to my work. Took a jewellery brand from ₹5 lakh to ₹70 lakh a month in three years.
+- **Performance marketing, 2020–2024.** 1,500+ campaigns and $10M+ in revenue for the brands I worked with, more than $8M of it attributed directly to my work. Grew one jewellery brand's monthly sales 14 times in three years.
 - **XLRI Jamshedpur, MBA in Finance.** XAT rank 3, 99.997 percentile. CFA Level II candidate.
 - **B.E. Mechanical Engineering**, Anna University.
 - **Investing.** 15.8% a year (XIRR) on my own portfolio since February 2021, against 11.8% for a Nifty 500 fund.
