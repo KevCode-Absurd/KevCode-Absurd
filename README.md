@@ -9,7 +9,7 @@
 
 </div>
 
-I spent close to four years buying Meta ads for consumer brands, did an MBA in finance at XLRI, and now build AI Blocks, a set of agents that help a D2C brand run its store.
+I spent close to four years buying ads for consumer brands, with more than 1,500 campaigns and over $10 million in revenue for the brands I worked with. Then I did an MBA in finance at XLRI, and now I build AI Blocks, a set of agents that help a D2C brand run its store.
 
 ---
 
@@ -45,7 +45,7 @@ Matches a store's actual bottleneck to the e-commerce playbooks that fit it, and
 
 - **Accenture, 2026.** Built an AI agent that gave senior leaders market insights for EMEA and the Americas, and wrote its system design.
 - **Ola Electric, 2025.** Strategy and go-to-market intern. Split ₹1–2 Cr across 60+ video creators and set up launch tracking for 1,175+ stores.
-- **Performance marketing, 2020–2024.** $8M+ in client revenue across the US, Europe and Asia. Took a jewellery brand from ₹5 lakh to ₹70 lakh a month in three years.
+- **Performance marketing, 2020–2024.** 1,500+ campaigns and $10M+ in revenue for the brands I worked with, more than $8M of it attributed directly to my work. Took a jewellery brand from ₹5 lakh to ₹70 lakh a month in three years.
 - **XLRI Jamshedpur, MBA in Finance.** XAT rank 3, 99.997 percentile. CFA Level II candidate.
 - **B.E. Mechanical Engineering**, Anna University.
 - **Investing.** 15.8% a year (XIRR) on my own portfolio since February 2021, against 11.8% for a Nifty 500 fund.
