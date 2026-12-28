@@ -28,7 +28,7 @@ A brand's sales, ad spend and product costs usually sit in different tools that 
 - **A person approves every change.** Budgets, launches and store edits wait for a yes.
 - **It covers the whole job:** Meta and Google ads, creative, landing pages, search, stock and profit after returns.
 
-[See the product](https://useaiblocks.com/d2c/founders) · [Walk around the demo town](https://aiblocks-town-demo.pages.dev/town/) · The code is private for now. Ask me and I'll walk you through it.
+[See the product](https://useaiblocks.com/d2c/founders) · The code is private for now. Ask me and I'll walk you through it.
 
 ### [AI Blocks](https://github.com/KevCode-Absurd/ai-building-blocks)
 A free library of AI skills, prompts, agents and workflows, with the tested ones marked. Live at [useaiblocks.com](https://useaiblocks.com), with ready-made agents at [agents.useaiblocks.com](https://agents.useaiblocks.com). I also published [a study of open-source agent skills in 2026](https://useaiblocks.com/research/agent-skills-2026).
